@@ -1,0 +1,219 @@
+#Version: 2.0
+#DirectExport
+
+Screens:
+  aiGenerate:
+    ObjectType: HmiScreen
+    Height: 322
+    Width: 318
+    ScriptModules:
+      VirtualTriggerModule:
+        ObjectType: HmiScriptModule
+        ScriptFile: aiGenerate.screen.VirtualTriggerModule.hmi.js
+      VirtualEventModule:
+        ObjectType: HmiScriptModule
+        ScriptFile: aiGenerate.screen.VirtualEventModule.hmi.js
+    Layers:
+      Layer_0:
+        ObjectType: HmiLayerPart
+        Items:
+          screenBackground:
+            ObjectType: HmiRectangle
+            BackColor: 0xFFF1F2F3
+            BackFillPattern: Solid
+            BorderWidth: 0
+            Enabled: True
+            Height: 322
+            Left: 0
+            RotationAngle: 0
+            Top: 0
+            Visible: True
+            Width: 318
+          headerBackground:
+            ObjectType: HmiRectangle
+            BackColor: 0xFF0BA4CC
+            BackFillPattern: Solid
+            BorderWidth: 0
+            Enabled: True
+            Height: 40
+            Left: 0
+            RotationAngle: 0
+            Top: 0
+            Visible: True
+            Width: 318
+          popupTitle:
+            ObjectType: HmiTextItem
+            Enabled: True
+            ForeColor: White
+            Height: 24
+            Left: 15
+            RotationAngle: 0
+            Text: TextLibrary.Text_Title
+            Top: 8
+            Visible: True
+            Width: 180
+            Font:
+              ObjectType: HmiFontPart
+              Description: FontLibrary.Font_Header
+          messageTitle:
+            ObjectType: HmiTextItem
+            Enabled: True
+            ForeColor: 0xFF111111
+            Height: 24
+            Left: 40
+            RotationAngle: 0
+            Text: TextLibrary.Text_MessageTitle
+            Top: 55
+            Visible: True
+            Width: 238
+            Font:
+              ObjectType: HmiFontPart
+              Description: FontLibrary.Font_MessageTitle
+          messageText:
+            ObjectType: HmiTextItem
+            Enabled: True
+            ForeColor: 0xFF555555
+            Height: 38
+            Left: 35
+            RotationAngle: 0
+            Text: TextLibrary.Text_Message
+            Top: 80
+            Visible: True
+            Width: 248
+            Font:
+              ObjectType: HmiFontPart
+              Description: FontLibrary.Font_Message
+          option1Button:
+            ObjectType: HmiTextBox
+            AlternateBackColor: 0xFF4B4C51
+            BackColor: 0xFF4B4C51
+            BorderWidth: 0
+            Enabled: True
+            ForeColor: White
+            Height: 40
+            Left: 15
+            ShowFocusVisual: True
+            Text: TextLibrary.Text_Option1
+            TextWrapping: NoWrap
+            Top: 153
+            Visible: True
+            Width: 288
+            Font:
+              ObjectType: HmiFontPart
+              Description: FontLibrary.Font_Button
+            Padding:
+              ObjectType: HmiPaddingPart
+              Bottom: 3
+              Left: 3
+              Right: 3
+              Top: 3
+          option2Button:
+            ObjectType: HmiTextBox
+            AlternateBackColor: 0xFF4B4C51
+            BackColor: 0xFF4B4C51
+            BorderWidth: 0
+            Enabled: True
+            ForeColor: White
+            Height: 40
+            Left: 15
+            ShowFocusVisual: True
+            Text: TextLibrary.Text_Option2
+            TextWrapping: NoWrap
+            Top: 209
+            Visible: True
+            Width: 288
+            Font:
+              ObjectType: HmiFontPart
+              Description: FontLibrary.Font_Button
+            Padding:
+              ObjectType: HmiPaddingPart
+              Bottom: 3
+              Left: 3
+              Right: 3
+              Top: 3
+          closeButton:
+            ObjectType: HmiTextBox
+            AlternateBackColor: 0xFFCDD2D6
+            BackColor: 0xFFCDD2D6
+            BorderWidth: 0
+            Enabled: True
+            ForeColor: 0xFF111111
+            Height: 41
+            Left: 15
+            ShowFocusVisual: True
+            Text: TextLibrary.Text_Close
+            TextWrapping: NoWrap
+            Top: 264
+            Visible: True
+            Width: 288
+            Font:
+              ObjectType: HmiFontPart
+              Description: FontLibrary.Font_ButtonClose
+            Padding:
+              ObjectType: HmiPaddingPart
+              Bottom: 3
+              Left: 3
+              Right: 3
+              Top: 3
+      Layer_1:
+        ObjectType: HmiLayerPart
+      Layer_2:
+        ObjectType: HmiLayerPart
+      Layer_3:
+        ObjectType: HmiLayerPart
+      Layer_4:
+        ObjectType: HmiLayerPart
+      Layer_5:
+        ObjectType: HmiLayerPart
+      Layer_6:
+        ObjectType: HmiLayerPart
+      Layer_7:
+        ObjectType: HmiLayerPart
+      Layer_8:
+        ObjectType: HmiLayerPart
+      Layer_9:
+        ObjectType: HmiLayerPart
+      Layer_10:
+        ObjectType: HmiLayerPart
+      Layer_11:
+        ObjectType: HmiLayerPart
+      Layer_12:
+        ObjectType: HmiLayerPart
+      Layer_13:
+        ObjectType: HmiLayerPart
+      Layer_14:
+        ObjectType: HmiLayerPart
+      Layer_15:
+        ObjectType: HmiLayerPart
+      Layer_16:
+        ObjectType: HmiLayerPart
+      Layer_17:
+        ObjectType: HmiLayerPart
+      Layer_18:
+        ObjectType: HmiLayerPart
+      Layer_19:
+        ObjectType: HmiLayerPart
+      Layer_20:
+        ObjectType: HmiLayerPart
+      Layer_21:
+        ObjectType: HmiLayerPart
+      Layer_22:
+        ObjectType: HmiLayerPart
+      Layer_23:
+        ObjectType: HmiLayerPart
+      Layer_24:
+        ObjectType: HmiLayerPart
+      Layer_25:
+        ObjectType: HmiLayerPart
+      Layer_26:
+        ObjectType: HmiLayerPart
+      Layer_27:
+        ObjectType: HmiLayerPart
+      Layer_28:
+        ObjectType: HmiLayerPart
+      Layer_29:
+        ObjectType: HmiLayerPart
+      Layer_30:
+        ObjectType: HmiLayerPart
+      Layer_31:
+        ObjectType: HmiLayerPart

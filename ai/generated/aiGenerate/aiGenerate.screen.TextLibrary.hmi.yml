@@ -1,0 +1,36 @@
+#Version: 2.0
+#DirectExport
+
+TextLibraries:
+  TextLibrary:
+    ObjectType: HmiTextLibrary
+    Type: Text
+    Languages:
+    - zh-CN
+    DefaultLanguage: zh-CN
+    Entries:
+      Text_Title:
+        ObjectType: HmiText
+        Text:
+        - Pop Up Title
+      Text_MessageTitle:
+        ObjectType: HmiText
+        Text:
+        - A short title is best.
+      Text_Message:
+        ObjectType: HmiText
+        Text:
+        - A message should be a short
+          complete sentence
+      Text_Option1:
+        ObjectType: HmiText
+        Text:
+        - Option 1
+      Text_Option2:
+        ObjectType: HmiText
+        Text:
+        - OPTION 2
+      Text_Close:
+        ObjectType: HmiText
+        Text:
+        - CLOSE
